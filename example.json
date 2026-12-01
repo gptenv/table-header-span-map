@@ -1,0 +1,58 @@
+{
+  "request": {
+    "columns": 3,
+    "header_rows": [
+      [
+        {
+          "id": "id",
+          "column": 1,
+          "span": 1
+        },
+        {
+          "id": "results",
+          "column": 2,
+          "span": 2
+        }
+      ],
+      [
+        {
+          "id": "week1",
+          "column": 2,
+          "span": 1
+        },
+        {
+          "id": "week2",
+          "column": 3,
+          "span": 1
+        }
+      ]
+    ]
+  },
+  "result": {
+    "columns": [
+      {
+        "column": 1,
+        "header_ids": [
+          "id"
+        ]
+      },
+      {
+        "column": 2,
+        "header_ids": [
+          "results",
+          "week1"
+        ]
+      },
+      {
+        "column": 3,
+        "header_ids": [
+          "results",
+          "week2"
+        ]
+      }
+    ],
+    "missing_bottom_headers": [
+      1
+    ]
+  }
+}
